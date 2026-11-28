@@ -1,0 +1,45 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Acquire-By-Hash: yes
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 28 Nov 2026 15:32:28 +0000
+Label: Laytrace
+Origin: Laytrace
+Suite: stable
+MD5Sum:
+ ba83058ad1cc0024db982a091232ca2c              641 main/binary-amd64/Packages
+ ccff737942bd24fc46446d07bbbdcfda              461 main/binary-amd64/Packages.gz
+ 0661110ccaa49c9d52cd60acdcdbf66d              641 main/binary-arm64/Packages
+ ccdac832122400d067c1fbda7b7424f1              461 main/binary-arm64/Packages.gz
+SHA1:
+ f07fd00ee2f35c41e0df0a77252060738fb5f498              641 main/binary-amd64/Packages
+ 98bc8768ddc8099cf2df4926c2b3ead284480d0e              461 main/binary-amd64/Packages.gz
+ c27e461d1899a757200047301a8fbf2cf1e9785c              641 main/binary-arm64/Packages
+ 01f78468eb52b249ad1b5b22591981ced9775a51              461 main/binary-arm64/Packages.gz
+SHA256:
+ 0e78f17d586db3c1409250b609b1b2738e83d81fa0dadb6cec22838af0becf83              641 main/binary-amd64/Packages
+ b0d1ddf87753a0e7482dc6bfb4a3b34272cd5625ba61e38a3dd9c390a457eecb              461 main/binary-amd64/Packages.gz
+ ee679588f877ae75d38ec1008bc086eed6aad88e1a256254c678fe5adaacfa14              641 main/binary-arm64/Packages
+ 9e0078073af84a1b59e629f614040bf214caa5ab7402c0ae1a544f8fd17cde57              461 main/binary-arm64/Packages.gz
+SHA512:
+ 08ed5d1b8f16ac1b32021cf1e29357182c308ea0e6e87cb0aaab9cf1508a6c2e05ed4df684e14d4c08e7bcd819be24b9706873b32e2eb2294922df9526e1009b              641 main/binary-amd64/Packages
+ 817945287173affe9a1aea3b14c93057d9d89268195d9a229ddd734db665507bb74abe774863ddb2b3a51478ee62cc9cdca90c3e54796f9ee16343c64f132f3a              461 main/binary-amd64/Packages.gz
+ fcff128c4d0f117fd5f978ac5fe2fec70a54f8db0cb8a60286c86274b2456faf3b6b016c41f3cb88180baecab378f60a21056db253f5df3c0f1977224a64530d              641 main/binary-arm64/Packages
+ 7032a7401652a7b59340055495fd1c4a415caca0e423918f4bb7defe992c4cd457f9f549c2441f0d77ecd90be39fe3ed29798ebbd90dcb7313058896270ae655              461 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCAAdFiEEKNCGpsJ+WNTmBkTrLEqglUTQHFoFAmsK9AwACgkQLEqglUTQ
+HFrDGgv+KnnJULqzTDEr5gTs31gr+8YkaYEAUidAzYyRLX4+J1TbhiKW5CMTqwM/
+dn/cm/z/dN46DLezgE92Myf2AjKdztHSSQy/RkMK4Ze8KPoOXuQ9qHjuNH0e5nzI
+baI45GKDCRd097Ycy1TT6G7roHtQSwNF5zk53307nII+NFd1EQXwG0JPJq0wWbTb
+5z3McdBTVs7W9ca7CA1CmmRtTQM5OTZVkNKfwM5tDeQCAfM+nCqBdSfvKBoX2Ijc
+hnwLsbJzdlHFirbTujI2MEKZwA3lWEBJsOtvm3Zj2BjeCWzdbpjvkU2A0o5GGxDp
+pC9vYQFQyfmUxfOe8kWq+X4tGhrdxZ5KfKIvvH9ZqSWdtkknZxBHza5ibBNGl3Ph
+eH6n5sHbMZfLlsL/NlF94p1wePCL+LZD6QpFDYVHSeL3QGTpDdo3O3SXJwc/PNFm
++Xcf+kpIkPzFug+iHmYLBS+MdjtdX295NVVG0NOsi8GnR4kdWhDIGiKeEa2Mme5O
+6kRDaMWE
+=dzsl
+-----END PGP SIGNATURE-----
