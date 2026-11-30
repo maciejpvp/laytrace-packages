@@ -58,3 +58,18 @@ SHA512: 6cc5c0b1c7bb50d8ef4007f8bdfc467c1ee4beb779de0c7de2fa46899684b0e97c817def
 Homepage: https://github.com/maciejpvp/Laytrace
 Description: Visualize Pulumi previews and AWS CDK changes
 
+Package: laytrace
+Architecture: amd64
+Version: 0.1.5
+Priority: optional
+Maintainer: maciejpvp <maciejpvp@users.noreply.github.com>
+Installed-Size: 11921
+Filename: pool/main/l/laytrace/amd64/laytrace_0.1.5_linux_amd64.deb
+Size: 4788128
+MD5sum: 4f6e02bac1aaf79fd31bf30064672cfa
+SHA1: 5eebf5497c6b6576e178d1db8af665f26bdeb896
+SHA256: 1c769a7faa2f6bfd8b6c573d42298c0a555924da7c8248ea1ca58e2b0ef3569b
+SHA512: 2fd1a5c92b44ac23da6fcb7d8cbd138257713a6db041e11dd07babd56b5a80956d863d8e6c983fb60cf26600f59fd24d0fe25b9f5153d21965d17749da76b260
+Homepage: https://github.com/maciejpvp/Laytrace
+Description: Visualize Pulumi previews and AWS CDK changes
+
